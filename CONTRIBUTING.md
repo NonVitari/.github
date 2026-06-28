@@ -2,6 +2,16 @@
 
 Welcome to the team! To maintain a clean repository, ensure high-quality code, and enable automation, all developers must adhere to the following workflow and guidelines.
 
+> [!IMPORTANT]
+> Before writing your first line of code or creating any assets, you **must** review our standards in the [Organization Official Wiki](https://github.com/NonVitari/.github/wiki).
+
+There you'll find:
+
+* C# Coding Standards
+* File and Image Naming Conventions
+* Unity Project Structure
+
+
 ---
 
 ## 1. Prerequisites (One-Time Setup)
